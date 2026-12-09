@@ -5,7 +5,7 @@
 }
 body{
     background-color:#4664ce;
-    background-image:url("/img/arkaplan.jpg");
+    background-image:url("arkaplan.jpg");
     background-size:cover;
     background-position:center;
 }
@@ -54,7 +54,7 @@ body{
 .yazilar{
     font-style:italic;
     color:rgba(232, 244, 255, 0.95);
-    font-size:17px;
+    font-size:20px;
     text-shadow:1px 1px 1px rgb(0, 200, 255);
 }
 header{
