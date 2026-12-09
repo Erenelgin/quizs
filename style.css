@@ -1,0 +1,125 @@
+*{
+    box-sizing:border-box;
+    font-family:Cursive, "Lucida Handwriting";
+    font-style:italic;
+}
+body{
+    background-color:#4664ce;
+    background-image:url("/img/arkaplan.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+#bas{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:10px;
+}
+.anakapsayici{
+    padding:18px;
+    margin-top:60px;
+    background-color:rgba(10, 28, 54, 0.84);
+    position:relative;
+    width:70%;
+    height:auto;
+    border:none;
+    animation-name:slide;
+    animation-duration:3s;
+    box-shadow:3px 3px 3px rgba(0, 12, 30, 0.65);
+    border-radius:10px;
+}
+.buton{
+    padding:4px;
+    width:90%;
+    height:40px;
+    border-radius:4px;
+    border:none;
+    font-size:15px;
+    color:rgba(245, 250, 255, 0.96);
+    background-color:rgba(18, 56, 98, 0.78);
+    box-shadow:2px 2px 2px rgb(1, 175, 255);
+}
+.buton:hover{
+    background-color:rgba(0, 180, 216, 0.36);
+}
+.cevapkapsayici{
+    display:flex;
+    margin-top:40px;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+.yazilar{
+    font-style:italic;
+    color:rgba(232, 244, 255, 0.95);
+    font-size:17px;
+    text-shadow:1px 1px 1px rgb(0, 200, 255);
+}
+header{
+    text-align:center;
+}
+h1{
+   color:rgba(240, 252, 255, 0.98); 
+   text-shadow:2px 2px 2px rgb(0, 200, 255);
+}
+#menu{
+    display:flex;
+    justify-content:center;
+    color:rgba(240, 252, 255, 0.98); 
+    text-shadow:2px 2px 2px rgb(0, 200, 255);
+    align-items:center;
+    position:fixed;
+    width:60px;
+    height:60px;
+    background-color:rgba(10, 28, 54, 0.84);
+    left:40px;
+    box-shadow:2px 2px 2px rgb(1, 175, 255);
+    border-radius:40%;
+}
+#menu:hover{
+    background-color:rgba(17, 64, 130, 0.84);
+}
+#icerik{
+    width:30%;
+    z-index:1000;
+    height:auto;
+    border-radius:10px;
+    box-shadow:2px 2px 2px rgb(1, 175, 255);
+    background-color:rgba(10, 28, 54, 0.84);
+    position:fixed;
+    display:none;
+}
+@keyframes loading{
+    from{
+        opacity:0;
+        transform:translateY(-30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+@keyframes slide{
+    from{
+        opacity:0;
+        transform:translateX(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+#kapama{
+    margin:5px;
+    border-radius:9px;
+    background-color:rgb(205, 22, 22);
+    border:none;
+    width:30px;
+    box-shadow:3px 3px 3px rgb(98, 31, 31);
+    
+}
+#kapama:hover{
+    background-color:rgb(239, 10, 10);
+}
